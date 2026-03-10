@@ -167,6 +167,12 @@ Build release binary:
 cargo build --release
 ```
 
+## TBD
+
+- Replace `<repository-url>` in the installation examples with the canonical clone URL for this repository.
+- Document the project's chosen license so the `License` section can be updated from its current placeholder.
+- Add contributor workflow and submission guidelines so the `Contributing` section can be updated from its current placeholder.
+
 ## License
 
 [Add your license here]
